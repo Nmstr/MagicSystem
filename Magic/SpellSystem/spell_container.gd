@@ -22,4 +22,3 @@ func _process(delta: float) -> void:
 
 func set_path(new_curve: Curve2D) -> void:
 	curve = new_curve
-

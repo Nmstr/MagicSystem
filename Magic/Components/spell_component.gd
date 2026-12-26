@@ -4,4 +4,3 @@ extends Resource
 
 func apply(action: SpellAction) -> void:
 	return Result.ok()
-

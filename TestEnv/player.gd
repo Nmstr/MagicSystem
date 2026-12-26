@@ -1,11 +1,11 @@
 extends CharacterBody2D
 
-
 @export var speed = 400
 @onready var spell_executor: SpellExecutor
 
 var fireball_spell: SpellContext
 var water_spell: SpellContext
+
 
 func _ready() -> void:
 	spell_executor = SpellExecutor.create(self)
@@ -19,11 +19,9 @@ func _ready() -> void:
 
 	fireball_spell.add_action(action)
 
-
-
 	water_spell = SpellContext.new()
 	var action2 = SpellAction.new()
-	
+
 	action2.add_component(load("res://Magic/Components/Shapes/wall.tres"))
 	action2.add_component(load("res://Magic/Components/Movement/forward.tres"))
 	action2.add_component(load("res://Magic/Components/Elements/water.tres"))

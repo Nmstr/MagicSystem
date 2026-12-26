@@ -1,7 +1,6 @@
 class_name SpellContext
 extends RefCounted
 
-
 var actions: Array[SpellAction]
 
 
@@ -15,4 +14,3 @@ func validate() -> Result:
 		if result.success != true:
 			return result
 	return Result.ok()
-
