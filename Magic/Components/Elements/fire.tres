@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ElementComponent" format=3 uid="uid://dpmxwi4fk8oup"]
+
+[ext_resource type="Script" uid="uid://d1nw4fle1fk67" path="res://Magic/Components/Elements/element_component.gd" id="1_xmiw3"]
+[ext_resource type="Shader" uid="uid://cuucpjhwtstbb" path="res://Magic/Components/Elements/fire.gdshader" id="2_b7hkw"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_crr6n"]
+shader = ExtResource("2_b7hkw")
+shader_parameter/time = 0.0
+shader_parameter/frame_scope = 2.50000011549012
+shader_parameter/use_system_time = true
+shader_parameter/time_accel = 5.0
+
+[resource]
+script = ExtResource("1_xmiw3")
+shader = SubResource("ShaderMaterial_crr6n")
+metadata/_custom_type_script = "uid://d1nw4fle1fk67"

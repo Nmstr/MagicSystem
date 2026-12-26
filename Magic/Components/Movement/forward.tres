@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MovementComponent" format=3 uid="uid://q5ebhqnu8tgs"]
+
+[ext_resource type="Script" uid="uid://dcav007dlj0r2" path="res://Magic/Components/Movement/movement_component.gd" id="1_2xi7q"]
+
+[sub_resource type="Curve2D" id="Curve2D_f23sx"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -500)
+}
+point_count = 2
+
+[resource]
+script = ExtResource("1_2xi7q")
+path = SubResource("Curve2D_f23sx")
+metadata/_custom_type_script = "uid://dcav007dlj0r2"

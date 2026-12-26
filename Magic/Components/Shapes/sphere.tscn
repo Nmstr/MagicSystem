@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bui8cxgeh2rfr"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_0k5x6"]
+radius = 35.0
+height = 70.0
+
+[node name="Sphere" type="Node2D" unique_id=823628924]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=856172776]
+mesh = SubResource("SphereMesh_0k5x6")

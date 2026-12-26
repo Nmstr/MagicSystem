@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ShapeComponent" format=3 uid="uid://c8yje2mqof4nt"]
+
+[ext_resource type="Script" uid="uid://r62j2dvh6vxo" path="res://Magic/Components/Shapes/shape_component.gd" id="1_guj01"]
+[ext_resource type="PackedScene" uid="uid://bui8cxgeh2rfr" path="res://Magic/Components/Shapes/sphere.tscn" id="2_0k5x6"]
+
+[resource]
+script = ExtResource("1_guj01")
+shape = ExtResource("2_0k5x6")
+metadata/_custom_type_script = "uid://r62j2dvh6vxo"

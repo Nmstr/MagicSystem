@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="ElementComponent" format=3 uid="uid://dein6sjl6whqv"]
+
+[ext_resource type="Script" uid="uid://d1nw4fle1fk67" path="res://Magic/Components/Elements/element_component.gd" id="1_66ru4"]
+[ext_resource type="Shader" uid="uid://bs5aj16xuosgg" path="res://Magic/Components/Elements/water.gdshader" id="2_o0b5y"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_o0b5y"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_3n2i0"]
+noise = SubResource("FastNoiseLite_o0b5y")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_hvuwo"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_xerkr"]
+noise = SubResource("FastNoiseLite_hvuwo")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_66ru4"]
+shader = ExtResource("2_o0b5y")
+shader_parameter/waterNoise = SubResource("NoiseTexture2D_xerkr")
+shader_parameter/waterDistortionNoise = SubResource("NoiseTexture2D_3n2i0")
+shader_parameter/waterColor = Color(0.117, 0.27, 0.58, 1)
+shader_parameter/colorCorection = 0.35
+shader_parameter/distortionForce = 0.01
+shader_parameter/WDBrightness = 1.5
+shader_parameter/WDFreq = 0.6
+shader_parameter/WDSize = 0.9
+shader_parameter/WDSpeed = 4.0
+shader_parameter/tiling = Vector2(1, 1)
+shader_parameter/offSetSpeed = Vector2(0.1, 0.1)
+shader_parameter/backGroundDirX = 0.01
+shader_parameter/backGroundDirY = 0.01
+
+[resource]
+script = ExtResource("1_66ru4")
+shader = SubResource("ShaderMaterial_66ru4")
+metadata/_custom_type_script = "uid://d1nw4fle1fk67"

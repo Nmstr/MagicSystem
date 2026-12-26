@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cy5wccpiobd2h"]
+
+[ext_resource type="Script" uid="uid://cy3wyaervqiy6" path="res://Magic/SpellSystem/spell_container.gd" id="1_u5pi6"]
+
+[node name="SpellContainer" type="Node2D" unique_id=976035000]
+script = ExtResource("1_u5pi6")
+
+[node name="Geometry" type="Node2D" parent="." unique_id=1610491248]
+
+[node name="Path" type="Path2D" parent="." unique_id=1760782796]
+
+[node name="PathFollow" type="PathFollow2D" parent="Path" unique_id=1059700557]
+loop = false
